@@ -1,0 +1,16 @@
+{
+  "name": "@faddymichel/macina",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"@faddymichel This is Experimental and no time for testing yet\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Faddy Michel <faddymichel@gmail.com>",
+  "license": "Unlicense",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.21.0"
+  }
+}
